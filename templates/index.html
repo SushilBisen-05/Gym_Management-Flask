@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GymBeast | Fitness Tracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-2 fade-up" href="#"><i class="fas fa-dumbbell me-2"></i>GYM BEAST</a>
+            <div class="ms-auto fade-up delay-1">
+                <a href="/login" class="btn btn-outline-light rounded-0 px-4 me-2">LOGIN</a>
+                <a href="/register" class="btn btn-light rounded-0 px-4">JOIN</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="vh-100 d-flex align-items-center text-center" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop'); background-size: cover;">
+        <div class="container">
+            <h1 class="display-1 fw-bold fade-up delay-1">PUSH YOUR <span class="text-secondary">LIMITS</span></h1>
+            <p class="fs-4 text-secondary mb-5 fade-up delay-2">THE ONLY WORKOUT YOU REGRET IS THE ONE THAT DIDN'T HAPPEN.</p>
+            <a href="/register" class="btn btn-light btn-lg rounded-0 px-5 py-3 fw-bold fade-up delay-3">GET STARTED</a>
+        </div>
+    </header>
+
+    <section class="container my-5 py-5">
+        <div class="row g-4 text-center">
+            <div class="col-md-4 fade-up delay-1">
+                <div class="card gym-card p-4">
+                    <i class="fas fa-bolt fa-3x mb-3"></i>
+                    <h4>Track Progress</h4>
+                    <p class="small text-secondary">Monitor your daily workout goals effortlessly.</p>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up delay-2">
+                <div class="card gym-card p-4">
+                    <i class="fas fa-fire fa-3x mb-3"></i>
+                    <h4>Burn Calories</h4>
+                    <p class="small text-secondary">Keep the fire burning with consistent sessions.</p>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up delay-3">
+                <div class="card gym-card p-4">
+                    <i class="fas fa-trophy fa-3x mb-3"></i>
+                    <h4>Win Daily</h4>
+                    <p class="small text-secondary">Achieve your targets and be a beast.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="fade-up">
+        <div class="container text-center">
+            <p class="text-secondary small">&copy; 2026 GYM BEAST | MADE FOR GAINS</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

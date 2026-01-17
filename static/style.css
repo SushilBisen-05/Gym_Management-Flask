@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary: #f8f9fa;
+    --dark-main: #212529;
+    --dark-card: #343a40;
+    --accent: #adb5bd;
+}
+
+body {
+    background-color: var(--dark-main);
+    color: var(--primary);
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+
+/* Sticky Navbar Design */
+.navbar {
+    background: rgba(0, 0, 0, 0.9) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--dark-card);
+}
+
+
+.hero-content {
+    animation: zoomIn 1s ease-out;
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.gym-card {
+    background: var(--dark-card);
+    border: 1px solid #495057;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: 0;
+}
+
+.gym-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+/* Custom Button */
+.btn-beast {
+    background: var(--primary);
+    color: var(--dark-main);
+    font-weight: 700;
+    border-radius: 0;
+    padding: 12px 30px;
+    border: 2px solid var(--primary);
+    transition: 0.3s;
+}
+
+.btn-beast:hover {
+    background: transparent;
+    color: var(--primary);
+}
+
+/* Footer Design */
+footer {
+    background: #000;
+    padding: 50px 0;
+    margin-top: 100px;
+    border-top: 4px solid var(--dark-card);
+}
+
+.fade-up {
+    animation: fadeInUp 0.8s ease forwards;
+    opacity: 0; 
+}
+
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.gym-card {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+}
